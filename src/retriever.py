@@ -76,7 +76,9 @@ class KnowledgeBase:
             return
 
         texts = [c.text for c in self.chunks]
-        self.vectorizer = TfidfVectorizer(stop_words="spanish")
+        # self.vectorizer = TfidfVectorizer(stop_words="spanish")
+        self.vectorizer = TfidfVectorizer(stop_words=None)
+
         self.tfidf_matrix = self.vectorizer.fit_transform(texts)
         print(f"[INFO] Indexados {len(self.chunks)} chunks de documentación SOAT.")
 

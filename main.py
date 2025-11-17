@@ -1,6 +1,6 @@
 # main.py
 from src.config import REPORTS_DIR
-from src.utils import print_banner if False else None  # opcional si quieres utils.py
+# from src.utils import print_banner if False else None  # opcional si quieres utils.py
 
 from src.planner import plan_from_instruction
 from src.retriever import KnowledgeBase
